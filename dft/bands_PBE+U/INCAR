@@ -1,0 +1,25 @@
+SYSTEM = Zn2InCuS44 PBE-vcr
+ENCUT = 520
+PREC = Accurate
+ISPIN = 1
+ISMEAR = 0
+SIGMA = 0.05
+EDIFF = 1E-6
+NELM = 100
+NCORE = 4
+LREAL = .FALSE.
+LWAVE = .FALSE.
+LCHARG = .FALSE.
+LASPH = .TRUE.
+LMAXMIX = 4
+ICHARG = 11
+NBANDS =320 
+NSW = 0
+IBRION = -1
+#ISIF = 3
+# DFT+U settings
+LDAU = .TRUE.
+LDAUTYPE = 2 # Dudarev scheme
+LDAUL = -1 -1 2 -1 # Zn d, In none, Cu d, S none
+LDAUU = 0.0 0.0 5.0 0.0 # Ueff: Zn 0, In 0, Cu 5 eV, S 0
+LDAUJ = 0.0 0.0 0.0 0.0
