@@ -1,0 +1,1 @@
+# CuZn2InS4-DFT-SCAPS
